@@ -37,8 +37,7 @@
 - HTML-CSS-JavaSript Debug,
 - Külső JS könyvtárak CDNJS (ChartJS, VisJS, Katex)
 
-## Számítógéphálózatok alapjai, Internet működése
-
+## Számítógéphálózatok alapjai, Internetes alkalmazások
 - Hálózati topológiák, hálózatok jellemzői
 - Számítógéphálózati protokollok (ssh, ftp, fttp, ...)
 - Internetes rendszerek működése (MVC fullstack alkalmazások, REST API, AJAX, CORS)
