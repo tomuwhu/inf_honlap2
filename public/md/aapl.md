@@ -4,7 +4,7 @@
 
 - [21] *Sándor Balázs Domonkos, Németh Tamás*:
 **Use data mining methods in quality measurement in the education systems**
-(CS)<sup>2</sup> - The 11th Conference of PhD Students in Computer Science (2018)
+(CS)² - The 11th Conference of PhD Students in Computer Science (2018)
 
 - [20] *Németh Tamás, Tornai Henrietta*: 
 **Scratch-től JavaScript-ig**
