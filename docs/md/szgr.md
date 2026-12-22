@@ -1,4 +1,4 @@
-# Számítógépes rendszerek
+# [Számítógépes rendszerek](https://tomuwhu.github.io/szgr/)
 
 ## Bevezetés az informatikába, alapfogalmak
 
