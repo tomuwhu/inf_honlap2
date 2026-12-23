@@ -6,7 +6,7 @@
   import Cv from './lib/csv.svelte';
 </script>
 
-<div class="ui pointing menu">
+<nav class="ui pointing menu site-menu" aria-label="Főmenü">
   <button class="{sm == 1 ? 'active' :''} item"
     onclick={() => sm = 1}>
     Adatlap
@@ -31,24 +31,25 @@
       </div>
     </div>
   </div>
-</div>
-
+</nav>
+<main>
 {#if sm == 1}
-  <p><Elerh /></p>
+  <Elerh />
 {/if}
 
 {#if sm == 2}
-  <p><Oktatas /></p>
+  <Oktatas />
 {/if}
 
 {#if sm == 3}
-  <p><Kutatas /></p>
+  <Kutatas />
 {/if}
 
 {#if sm == 4}
-  <p><Cv /></p>
+  <Cv />
 {/if}
 
+</main>
 <style>
   button {
     all: unset;

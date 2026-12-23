@@ -22,19 +22,17 @@
         user-select: none;
     }
     .c {
-        display: flex; 
+        display: flex; flex-wrap: wrap; gap: 16px; max-width: 1100px; margin: auto; align-items: flex-start;
     }
     .elerh {
         text-align: left;
-        margin-left: 20px;
-        font-size: 18px;
+        flex: 1 1 260px; min-width: 0; overflow-wrap: anywhere; font-size: 18px;
     }
     .image {
-        margin-left: 20px;
-        margin-right: 20px;
+        margin: 0;
     }
     .image img {
-        width: 150px;
+        width: 150px; max-width: 100%; height: auto;
         border-radius: 20px;
         border: solid 10px white;
     }
@@ -56,4 +54,10 @@
         color: #535bf2;
     }
 
+    @media (max-width: 650px) {
+        .c { flex-direction: column; align-items: center; }
+        .elerh { flex: 1 1 auto; width: 100%; text-align: center; font-size: 16px; }
+        .email { letter-spacing: 0; }
+        .image img { width: 120px; }
+    }
 </style>
