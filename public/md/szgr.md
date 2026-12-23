@@ -1,4 +1,4 @@
-# [Számítógépes rendszerek](https://tomuwhu.github.io/szgr/)
+# Számítógépes rendszerek
 
 ## Bevezetés az informatikába, alapfogalmak
 
@@ -42,3 +42,5 @@
 - Számítógéphálózati protokollok (ssh, ftp, fttp, ...)
 - Internetes rendszerek működése (MVC fullstack alkalmazások, REST API, AJAX, CORS, JSON formátum)
 - API-k használata (ChartNorris API, OpenLibrary, PokéAPI, StockFish-API, FEN formátum), Bionic Local Model API
+
+[Jegyzet](https://tomuwhu.github.io/szgr/)
